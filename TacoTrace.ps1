@@ -29,7 +29,7 @@
 
 .NOTES
     Author:  @pin3c0n3 https://taco.solutions/
-    Version: 1.0.0
+    Version: 1.0.1
 #>
 [CmdletBinding()]
 param(
@@ -48,7 +48,7 @@ param(
 
 # Script identity - keep ScriptVersion in sync with the .NOTES block and README changelog.
 $script:ScriptName    = 'TacoTrace'
-$script:ScriptVersion = '1.0.0'
+$script:ScriptVersion = '1.0.1'
 $script:ScriptTagline = 'a small tool that traces where your connection breaks'
 $script:ScriptAuthor  = '@pin3c0n3'
 $script:ScriptUrl     = 'https://taco.solutions/'

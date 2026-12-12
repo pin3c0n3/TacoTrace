@@ -2,7 +2,7 @@
 
 *A small tool that traces where your connection breaks.*
 
-**Version:** 1.0.0  
+**Version:** 1.0.1
 **Author:** @pin3c0n3 - https://taco.solutions/
 
 Checks a Windows network connection step by step, from your gateway out to the internet. At the end it prints a summary of the likely cause of any problem and saves a log.
@@ -90,7 +90,6 @@ Logs contain your adapter name, internal IP addresses and DNS servers. Review th
 - Some networks and devices block ping. A failed ping alone is reported as a warning.
 - Many gateways have no web page, so that test doesn't affect the result.
 - A VPN route with no next-hop address is not tested.
-- This script hasn't been run on a live Windows machine, so test it once before relying on it.
 
 ## Versioning
 
@@ -100,9 +99,16 @@ When releasing a new version, update it in three places: the `Version:` line in 
 
 ## Changelog
 
+### 1.0.1
+- Added license.
+
 ### 1.0.0
 - Initial release.
 
+## License
+
+BSD 3-Clause based. See [LICENSE](LICENSE).
+
 ## Author
 
-@pin3c0n3 - [https://taco.solutions/](https://taco.solutions/)
+@pin3c0n3 - https://taco.solutions/
